@@ -32,7 +32,7 @@
 
 
     ```bash
-    cp ./aquatone /usr/bin/
+    sudo cp ./aquatone /usr/bin/
     ```
 
 5. Install FeroxBuster:
