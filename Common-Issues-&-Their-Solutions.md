@@ -1,6 +1,6 @@
 ## It doesn't load the correct results -
 
-> Its storing all indexed domains after a search in a file domains.txt, so let the functionalities load their outputs before searching for newer domains.
+> Its storing all indexed domains after a search in a file domains.txt, so let the functionalities load their outputs before searching for newer domains because doing that will overwrite the file.
 
 ## Its showing request timeout / screenshot timeout for so many domains -
 
