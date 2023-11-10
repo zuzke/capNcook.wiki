@@ -12,7 +12,7 @@ Please see the sidebar on the right-hand side for all of our pages.
 
 - [Installing capNcook](https://github.com/hoodietramp/capNcook/wiki/Installation)
 
-- [Common Issues and their solutions](https://github.com/hoodietramp/issues)
+- [Common Issues and their solutions](https://github.com/hoodietramp/capNcook/issues)
 
 # Pages to help you understand how capNcook works
 
