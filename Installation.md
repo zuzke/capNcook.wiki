@@ -113,7 +113,7 @@
     rm x86_64-linux-feroxbuster.zip
     ```
 
-6. Uncomment these lines in the `torrc` file provided in this repo:
+6. Uncomment these lines in the `torrc` file provided with this repo:
 
     ```bash
     HiddenServiceDir /var/lib/tor/capNcook/ 
