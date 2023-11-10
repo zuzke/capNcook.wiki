@@ -143,6 +143,6 @@
     python3 app.py
     ```
 
-9. Access the hidden service in tor browser via onion link provided when you run application (`h00dy*****************************.onion`) in your case it'd be random.
+9. Access the hidden service in tor browser (`h00dy*****************************.onion`) in your case it'd be random.
 
 > P.S if you want to generate a vanity onion address, kindly refer to this repo - [github.com/cathugger/mkp224o](https://github.com/cathugger/mkp224o)
