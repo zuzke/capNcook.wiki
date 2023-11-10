@@ -1,3 +1,5 @@
-## Welcome to the capNcook wiki!
+Welcome to the capNcook wiki!
 
-[capNcook workflow](https://my.visme.co/view/n0qey8xz-capncook-workflow)
+In this wiki you'll find lots of information about capNcook.
+
+Please see the sidebar on the right-hand side for all of our pages.
