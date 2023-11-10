@@ -23,8 +23,8 @@
     ```bash
     wget https://github.com/michenriksen/aquatone/releases/download/v1.7.0/aquatone_linux_amd64_1.7.0.zip
     unzip aquatone_linux_amd64_1.7.0.zip
-    mv aquatone /usr/bin/
-    chmod +x /usr/bin/aquatone
+    sudo mv aquatone /usr/bin/
+    sudo chmod +x /usr/bin/aquatone
     rm LICENSE.txt README.md aquatone_linux_amd64_1.7.0.zip
     ```
 
@@ -40,8 +40,8 @@
     ```bash
     wget https://github.com/epi052/feroxbuster/releases/download/v2.10.0/x86_64-linux-feroxbuster.zip
     unzip x86_64-linux-feroxbuster.zip
-    mv feroxbuster /usr/bin/
-    chmod +x /usr/bin/feroxbuster
+    sudo mv feroxbuster /usr/bin/
+    sudo chmod +x /usr/bin/feroxbuster
     rm x86_64-linux-feroxbuster.zip
     ```
 6. Start Tor service:
@@ -91,8 +91,8 @@
     ```bash
     wget https://github.com/michenriksen/aquatone/releases/download/v1.7.0/aquatone_linux_amd64_1.7.0.zip
     unzip aquatone_linux_amd64_1.7.0.zip
-    mv aquatone /usr/bin/
-    chmod +x /usr/bin/aquatone
+    sudo mv aquatone /usr/bin/
+    sudo chmod +x /usr/bin/aquatone
     rm LICENSE.txt README.md aquatone_linux_amd64_1.7.0.zip
     ```
 
@@ -100,7 +100,7 @@
 
 
     ```bash
-    cp ./aquatone /usr/bin/
+    sudo cp ./aquatone /usr/bin/
     ```
 
 5. Install FeroxBuster:
@@ -108,8 +108,8 @@
     ```bash
     wget https://github.com/epi052/feroxbuster/releases/download/v2.10.0/x86_64-linux-feroxbuster.zip
     unzip x86_64-linux-feroxbuster.zip
-    mv feroxbuster /usr/bin/
-    chmod +x /usr/bin/feroxbuster
+    sudo mv feroxbuster /usr/bin/
+    sudo chmod +x /usr/bin/feroxbuster
     rm x86_64-linux-feroxbuster.zip
     ```
 
@@ -127,7 +127,7 @@
 7. Copy this torrc in `/etc/tor/` folder and start tor service:
 
     ```bash
-    cp ./torrc /etc/tor/
+    sudo cp ./torrc /etc/tor/
     sudo systemctl start tor
     ```
 
