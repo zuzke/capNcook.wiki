@@ -48,8 +48,8 @@
 
     ```bash
     sudo cp ./torrc /etc/tor/torrc
-    sudo chmod 644 /run/tor/control.authcookie
     sudo systemctl start tor
+    sudo chmod 644 /run/tor/control.authcookie
     ```
 
 7. Run the application:
@@ -130,8 +130,8 @@
 
     ```bash
     sudo cp ./torrc /etc/tor/torrc
-    sudo chmod 644 /run/tor/control.authcookie
     sudo systemctl start tor
+    sudo chmod 644 /run/tor/control.authcookie
     ```
 
 8. Run the application:
