@@ -48,7 +48,13 @@
 
     ```bash
     sudo cp ./torrc /etc/tor/torrc
+    ```
+    
+    ```bash
     sudo systemctl start tor
+    ```
+    
+    ```bash
     sudo chmod 644 /run/tor/control.authcookie
     ```
 
@@ -130,7 +136,13 @@
 
     ```bash
     sudo cp ./torrc /etc/tor/torrc
+    ```
+    
+    ```bash
     sudo systemctl start tor
+    ```
+    
+    ```bash
     sudo chmod 644 /run/tor/control.authcookie
     ```
 
