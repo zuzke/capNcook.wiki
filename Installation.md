@@ -1,3 +1,13 @@
+# Setup via docker
+
+1. Pull and run the docker image
+
+    ```bash
+    sudo docker pull hoodietramp/capncook:latest
+    sudo docker run -p 5000:5000 hoodietramp/capncook:latest
+    ```
+<hr>
+
 # Setup on localhost
 
 1. Install the necessities:
@@ -161,14 +171,3 @@
 9. Access the hidden service in tor browser (`h00dy*****************************.onion`) in your case it'd be random.
 
 > P.S if you want to generate a vanity onion address, kindly refer to this repo - [github.com/cathugger/mkp224o](https://github.com/cathugger/mkp224o)
-
-<hr>
-
-# Setup via docker
-
-1. Pull and run the docker image
-
-    ```bash
-    sudo docker pull hoodietramp/capncook:v1.0
-    sudo docker run -p 5000:5000 hoodietramp/capncook:v1.0
-    ```
